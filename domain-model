@@ -1,0 +1,21 @@
+# customer.py
+class Customer:
+    def __init__(self, name):
+        # validation to be added
+        self._name = name
+
+# -----------------------------------------
+# coffee.py
+class Coffee:
+    def __init__(self, name):
+        # validation to be added
+        self._name = name
+
+# -----------------------------------------
+# order.py
+class Order:
+    def __init__(self, customer, coffee, price):
+        # validation to be added
+        self._customer = customer
+        self._coffee = coffee
+        self._price = price
