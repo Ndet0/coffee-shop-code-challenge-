@@ -16,9 +16,7 @@ class Coffee:
             raise ValueError("Coffee name must be at least 3 characters long.")
         self._name = value
 
-    # -----------------------------
-    # RELATIONSHIP METHODS
-    # -----------------------------
+
     def orders(self):
         """Return all orders for this coffee."""
         return [order for order in Order.all if order.coffee is self]
@@ -27,9 +25,6 @@ class Coffee:
         """Return unique customers who ordered this coffee."""
         return list({order.customer for order in self.orders()})
 
-    # -----------------------------
-    # AGGREGATES
-    # -----------------------------
     def num_orders(self):
         """Total number of orders for this coffee."""
         return len(self.orders())
