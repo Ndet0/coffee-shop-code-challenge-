@@ -1,7 +1,8 @@
 import pytest
-from customer import Customer
-from coffee import Coffee
-from order import Order
+from coffee_shop_code_challenge.customer import Customer
+from coffee_shop_code_challenge.coffee import Coffee
+from coffee_shop_code_challenge.order import Order
+
 
 def test_customer_name_validation():
     with pytest.raises(ValueError):
