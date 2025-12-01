@@ -1,24 +1,15 @@
-from customer import Customer
-from coffee import Coffee
-from order import Order
+from lib.customer import Customer
+from lib.coffee import Coffee
 
-# Create objects
-c1 = Customer("Festus")
-c2 = Customer("Jackal")
+def run_demo():
+    c = Customer("Alice")
+    latte = Coffee("Latte")
+    c.create_order(latte, 3.5)
 
-coffee1 = Coffee("Espresso")
-coffee2 = Coffee("Latte")
+    print("Orders by Alice:", c.orders())
+    print("Coffees Alice ordered:", c.coffees())
+    print("Orders for Latte:", latte.orders())
+    print("Average Latte price:", latte.average_price())
 
-# Create orders
-c1.create_order(coffee1, 5)
-c1.create_order(coffee1, 6)
-c2.create_order(coffee1, 4)
-
-# Show relationships
-print("C1 orders:", c1.orders())
-print("C1 coffees:", c1.coffees())
-
-print("Espresso orders:", coffee1.orders())
-print("Espresso avg price:", coffee1.average_price())
-
-print("Most aficionado:", Customer.most_aficionado(coffee1).name)
+if __name__ == "__main__":
+    run_demo()
